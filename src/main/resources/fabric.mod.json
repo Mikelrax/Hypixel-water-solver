@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "mwatersolver",
+  "version": "${version}",
+  "name": "MWaterSolver",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/mwatersolver/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "dev.mikelrax.mwatersolver.client.MwatersolverDataGenerator"
+    ],
+    "client": [
+      "dev.mikelrax.mwatersolver.client.MwatersolverClient"
+    ],
+    "main": [
+      "dev.mikelrax.mwatersolver.Mwatersolver"
+    ]
+  },
+  "mixins": [
+    "mwatersolver.mixins.json",
+    {
+      "config": "mwatersolver.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-language-kotlin": ">=${kotlin_loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "hypixel-mod-api": ">=1.0.1"
+  }
+}
