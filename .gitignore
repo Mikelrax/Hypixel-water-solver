@@ -1,0 +1,50 @@
+.gradle/
+build/
+/out/
+/.gradle/
+
+# Gradle wrapper (keep wrapper properties, but ignore wrapper caches)
+/gradle/wrapper/gradle-wrapper.jar
+
+# Kotlin/Java build outputs and caches
+**/build/
+/kotlin/
+devlibs/
+.loom-cache/
+loom-cache/
+
+# Temporary files
+tmp/
+temp/
+processIncludeJars/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+*.log
+
+# Keystores and secrets
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Misc caches
+.cache/
+
+# Ignore build outputs from other tools
+target/
